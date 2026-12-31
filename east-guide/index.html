@@ -117,6 +117,7 @@ render();scrollTo(0,0)});
 ["touchstart","scroll"].forEach(function(n){addEventListener(n,idle,{passive:true})});
 var H={woon:"운",sol:"솔",wol:"월",dam:"담",hyang:"향"}[location.hash.slice(1).toLowerCase()];
 if(H){room=H;reset=function(){}}
+if(Math.min(screen.width,screen.height)<600)reset=function(){};
 render();
 </script>
 </body></html>
